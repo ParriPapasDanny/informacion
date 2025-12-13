@@ -1,0 +1,260 @@
+/* BODY */
+body {
+    margin: 0;
+    padding-top: 60px;
+    background-image: url('images/fondo.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+/* LOGO */
+.logo-contenedor {
+    text-align: center;
+}
+
+.logo {
+    width: 80%;
+    max-width: 350px;
+    height: auto;
+
+   
+    box-shadow:
+        0 0 10px rgba(255, 80, 0, 0.9),
+        0 0 20px rgba(255, 120, 0, 0.7),
+        0 0 35px rgba(255, 150, 0, 0.5);
+    
+    border-radius: 12px; 
+}
+
+/* FRASE */
+.frase {
+    color: #ffffff;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.4rem;
+    margin-top: 25px;
+    text-align: center;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    text-shadow:
+        0 0 10px rgba(255, 80, 0, 0.9),
+        0 0 20px rgba(255, 120, 0, 0.7),
+        0 0 35px rgba(255, 150, 0, 0.5);
+}
+
+
+
+
+.menu {
+    display: flex;
+    gap: 40px;
+    width: 90%;
+    max-width: 900px;
+    margin-top: 60px;
+    justify-content: center;
+}
+
+.columna {
+    display: flex;
+    flex-direction: column;
+    gap: 40px; /* espacio entre productos verticalmente */
+}
+
+.producto {
+    text-align: center;
+    color: white;
+    width: 85%; /* ocupa toda la columna */
+}
+
+/* TITULO */
+.producto-titulo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2rem;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    color: #ffae00;
+}
+
+/* IMAGEN */
+.producto-img {
+    width: 60%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+      
+    box-shadow:
+        0 0 10px rgba(255, 80, 0, 0.9),
+        0 0 20px rgba(255, 120, 0, 0.7),
+        0 0 35px rgba(255, 150, 0, 0.5);
+    
+    border-radius: 12px; 
+}
+
+.producto-img2{
+    width: 90%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+     height: 175px;  
+       
+    box-shadow:
+        0 0 10px rgba(255, 80, 0, 0.9),
+        0 0 20px rgba(255, 120, 0, 0.7),
+        0 0 35px rgba(255, 150, 0, 0.5);
+    
+    border-radius: 12px; 
+    
+    
+}
+
+
+.producto-img3{
+ width: 60%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+     height: 180px; 
+       
+    box-shadow:
+        0 0 10px rgba(255, 80, 0, 0.9),
+        0 0 20px rgba(255, 120, 0, 0.7),
+        0 0 35px rgba(255, 150, 0, 0.5);
+    
+    border-radius: 12px; 
+    
+}
+
+.producto-img4{
+      width: 90%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+     height: 172px;  
+    
+       
+    box-shadow:
+        0 0 10px rgba(255, 80, 0, 0.9),
+        0 0 20px rgba(255, 120, 0, 0.7),
+        0 0 35px rgba(255, 150, 0, 0.5);
+    
+    border-radius: 12px; 
+    
+}
+
+
+/* DESCRIPCIÓN */
+.producto-desc {
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+/* PRECIO */
+.producto-precio {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    color: #ff6a00;
+}
+
+/* RESPONSIVE (CELULAR) */
+@media (max-width: 768px) {
+    .menu {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .producto {
+        width: 100%;
+    }
+}
+
+/* BOTÓN WHATSAPP AMBIENTADO */
+.btn-whatsapp {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(45deg, #ff6a00, #ffae00); /* colores cálidos tipo fuego */
+    color: white;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.5rem;
+    padding: 12px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    box-shadow:
+        0 0 10px rgba(255, 80, 0, 0.8),
+        0 0 20px rgba(255, 120, 0, 0.6),
+        0 0 35px rgba(255, 150, 0, 0.4); /* resplandor tipo fuego */
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+.btn-whatsapp:hover {
+    transform: scale(1.1);
+    box-shadow:
+        0 0 15px rgba(255, 80, 0, 1),
+        0 0 30px rgba(255, 120, 0, 0.8),
+        0 0 50px rgba(255, 150, 0, 0.6); /* resplandor más intenso al pasar el mouse */
+}
+
+.whatsapp-icon {
+    width: 30px;
+    height: 30px;
+}
+
+
+
+
+/* FOOTER */
+.footer {
+    width: 100%;
+    background-color: rgba(0,0,0,0.8); /* fondo oscuro semi-transparente */
+    color: #fff;
+    padding: 40px 20px 20px 20px;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+}
+
+.footer a {
+    color: #ffae00; /* mismo tono de tus títulos */
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.footer-contenedor {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto 20px auto;
+    text-align: left;
+}
+
+.footer-seccion h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.5rem;
+    color: #ffae00;
+    margin-bottom: 10px;
+   
+}
+
+.footer-seccion p {
+    margin: 5px 0;
+    font-size: 1rem;
+}
+
+.footer-copyright {
+    font-size: 0.9rem;
+    color: #aaa;
+    margin-top: 60px;
+}
